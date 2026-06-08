@@ -1,0 +1,9 @@
+¿Por qué es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada?
+RT: Es importante ya que los reportes estructurados permiten automatizar el procesamiento de la informacion.
+Tambien nos ayuda a reducir errores humanos y ayuda a acelerar los tiempos de respuesta ante incidentes.
+Al utilizar formatos JSON, los datos enviados por los ciudadanos pueden ser interpretados directamente sin necesidad de intervencion manual.
+Esto facilita la integracion con bases de datos, sistemas de analisis en tiempo real.
+Ademas una recepcion estructurada evita errores del lenguaje natural y permite priorizar emergencias de forma objetiva.
+Tambien mejora la trazabilidad de cada reporte desde su origen hasta su resolucion.
+En contextos de participacion ciudadana genera confianza al garantizar que la informacion no se pierda.
+Finalmente posibilita la generacion de estadisticas precisas para la toma de decisiones.

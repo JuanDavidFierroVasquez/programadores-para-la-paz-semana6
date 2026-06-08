@@ -1,0 +1,4 @@
+{
+  "tipo": "Fuga de agua",
+  "descripcion": "Hay una tuberia rota en la carrera 9 con calle 18"
+}
